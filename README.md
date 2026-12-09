@@ -45,15 +45,8 @@
 </a>
 <br/>
 
-<img align="center" src="https://github-readme-stats.vercel.app/api/top-langs/?username=patriilaago&theme=tokyonight&layout=compact&hide_border=false&forks=true&all=true&cache_seconds=1800&v=1" />
+<h2 align="center">🐍 Contribuciones</h2>
 
-</div>
-
-
-
-
-
-
-
-
-
+<p align="center">
+  <img src="https://raw.githubusercontent.com/NataliaBlancoAgudin/NataliaBlancoAgudin/output/snake-dark.svg" alt="Snake animation" width="100%" />
+</p>
