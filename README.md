@@ -45,8 +45,6 @@
 </a>
 <br/>
 
-<h2 align="center">🐍 Contribuciones</h2>
-
-<p align="center">
-  <img src="https://raw.githubusercontent.com/patriilaago/patriilaago/output/snake-dark.svg" alt="Snake animation" width="100%" />
-</p>
+<footer>
+  <img src="Multimedia/Footer.svg" alt="footer" />
+</footer>
