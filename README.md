@@ -18,6 +18,21 @@
 
 <p align="center"><img src="https://raw.githubusercontent.com/KevinPatel04/KevinPatel04/master/header.png"></p>
 
+</div>
+
+```text
+const patricia = {
+  vive_en: "Oviedo, Asturias, España",
+  actualmente: ["Estudiante de Ingeniería Informática del Software en la Universidad de Oviedo"],
+  formacion: ["Ing. Informática del Software – Universidad de Oviedo"],
+  idiomas: ["Español (nativo)", "Inglés (C1)"],
+  intereses: ["dirección de proyectos", "desarrollo full-stack", "desarollo aplicaciones móviles"],
+  filosofia: "Fail fast, learn faster"
+};
+```
+
+<br>
+
 <!--h1 without bottom border-->
 <div id="user-content-toc">
   <ul align="center">
@@ -45,6 +60,3 @@
 </a>
 <br/>
 
-<footer>
-  <img src="Multimedia/Footer.svg" alt="footer" />
-</footer>
