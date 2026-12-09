@@ -12,12 +12,8 @@
 <!--h2 without bottom border-->
 <div id="user-content-toc">
   <ul align="center">
-    <summary><h2 style="display: inline-block">Girls who code write the future</h2></summary>
+    <summary><h2 style="display: inline-block">👋 Sobre mí</h2></summary>
   </ul>
-</div>
-
-<p align="center"><img src="https://raw.githubusercontent.com/KevinPatel04/KevinPatel04/master/header.png"></p>
-
 </div>
 
 ```text
