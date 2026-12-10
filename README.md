@@ -56,3 +56,5 @@ const patricia = {
 </a>
 <br/>
 
+![snake gif](https://github.com/patriilaago/patriilaago/blob/output/github-contribution-grid-snake.svg)
+
