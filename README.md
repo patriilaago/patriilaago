@@ -21,8 +21,6 @@ const patricia = {
 };
 ```
 
-<br>
-
 <h2 align="center">Technologies That I Know👨🏻‍💻</h2>
 
 <!--tech stack icons-->
