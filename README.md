@@ -16,8 +16,7 @@ const patricia = {
   actualmente: ["Estudiante de Ingeniería Informática del Software en la Universidad de Oviedo"],
   formacion: ["Ing. Informática del Software – Universidad de Oviedo"],
   idiomas: ["Español (nativo)", "Inglés (C1)"],
-  intereses: ["dirección de proyectos", "desarrollo full-stack", "desarollo aplicaciones móviles"],
-  filosofia: "Fail fast, learn faster"
+  intereses: ["dirección de proyectos", "desarrollo full-stack", "desarollo aplicaciones móviles"]
 };
 ```
 
@@ -52,4 +51,4 @@ const patricia = {
 
 ---
 
-> *"La calidad del software no es una opción, es una responsabilidad técnica."*
+> *"Fail fast, learn faster."*
