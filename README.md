@@ -1,14 +1,14 @@
 <!--horizontal divider(gradiant)-->
 <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif">
 
-![Estudiante de Ingeniería Informática del Software](https://readmes.pages.dev/text/say/Estudiante%20de%20Ingenier%C3%ADa%20Inform%C3%A1tica%20del%20Software/typing/mono/color-2bb3a3)
-
 <!--h1 without bottom border-->
 <div id="user-content-toc">
   <ul align="center">
     <summary><h1 style="display: inline-block">Bienvenid@ al Github de Patricia 👋</h1></summary>
   </ul>
 </div>
+
+![Estudiante de Ingeniería Informática del Software](https://readmes.pages.dev/text/say/Estudiante%20de%20Ingenier%C3%ADa%20Inform%C3%A1tica%20del%20Software/typing/mono/color-2bb3a3)
 
 <h2 align="center">👋 Sobre mí</h2>
 
