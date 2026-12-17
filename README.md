@@ -49,3 +49,7 @@ const patricia = {
 ![snake gif](https://github.com/patriilaago/patriilaago/blob/output/github-snake-dark.svg)
 
 </div>
+
+---
+
+> *"La calidad del software no es una opción, es una responsabilidad técnica."*
