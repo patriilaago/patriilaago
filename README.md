@@ -57,7 +57,7 @@ const patricia = {
   <a href="https://www.instagram.com/patriilaago_/" target="_blank">
     <img src="https://skill-icons-v2.vercel.app/api/icons?i=instagram&theme=dark" alt="Instagram" />
   </a>
-  <a href="mailto:patrilagomartin@gmail.com">
+  <a href="https://mail.google.com/mail/?view=cm&to=patrilagomartin@gmail.com" target="_blank">
     <img src="https://skill-icons-v2.vercel.app/api/icons?i=gmail&theme=dark" alt="Gmail" />
   </a>
 </p>
