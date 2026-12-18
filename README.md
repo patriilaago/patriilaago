@@ -27,7 +27,7 @@ const patricia = {
 <!--tech stack icons-->
 <p align="center">
   <a href="https://skillicons.dev">  
-    <img src="https://skill-icons-v2.vercel.app/api/icons?i=git,cpp,css,discord,docker,github,html,java,js,linux,sqlite,mongodb,mysql,nodejs,py,react,vscode,maven,arduino,azure,eclipse,kotlin,androidstudio,firebase,obsidian,jetpackcompose,pbi,pycharm&perline=14&theme=dark" />
+    <img src="https://skill-icons-v2.vercel.app/api/icons?i=git,cpp,css,discord,docker,js,arduino,html,sqlite,mongodb,github,java,linux,mysql,nodejs,py,react,vscode,maven,azure,eclipse,kotlin,androidstudio,firebase,obsidian,jetpackcompose,pbi,pycharm&perline=14&theme=dark" />
   </a>
 </p>
 
